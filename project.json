@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "platform": "gabbro",
+  "name": "Nacho",
+  "author": "Nacho Otal",
+  "uuid": "68c49c34-a049-4955-830f-d0f44d3aad5d",
+  "version": "1.1",
+  "backgroundColor": "#000000",
+  "elements": [
+    {
+      "id": "el_mxnmoll97",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "locked": true,
+      "type": "analog",
+      "name": "Analog dial",
+      "size": 260,
+      "showHour": true,
+      "showMinute": true,
+      "showSecond": true,
+      "hourColor": "#aaaaaa",
+      "minuteColor": "#ffffff",
+      "secondColor": "#aa5555",
+      "hourWidth": 8,
+      "minuteWidth": 8,
+      "secondWidth": 3,
+      "hourLength": 55,
+      "minuteLength": 82,
+      "secondLength": 90,
+      "showTicks": true,
+      "tickColor": "#ffffff",
+      "tickLength": 12,
+      "tickWidth": 4,
+      "minuteTicks": false,
+      "showCenterDot": true,
+      "centerDotColor": "#ffaaaa",
+      "centerDotRadius": 10,
+      "roundedHands": true,
+      "roundedTicks": true
+    },
+    {
+      "id": "el_mxnmoanl5",
+      "x": 170,
+      "y": 120,
+      "visible": true,
+      "locked": false,
+      "type": "time",
+      "mode": "date",
+      "name": "Date",
+      "w": 74,
+      "h": 18,
+      "align": "center",
+      "color": "#aaaaaa",
+      "font": {
+        "kind": "system",
+        "key": "FONT_KEY_GOTHIC_18"
+      },
+      "format": "%a %d",
+      "stripLeadingZero": false,
+      "uppercase": true
+    },
+    {
+      "id": "el_mxnsqflab",
+      "x": 50,
+      "y": 30,
+      "visible": true,
+      "locked": false,
+      "type": "text",
+      "name": "Label",
+      "w": 156,
+      "h": 20,
+      "align": "center",
+      "color": "#aaaaaa",
+      "font": {
+        "kind": "system",
+        "key": "FONT_KEY_GOTHIC_18"
+      },
+      "text": "Pebble"
+    }
+  ],
+  "fonts": [],
+  "images": [],
+  "options": {
+    "forceSecondTicks": false,
+    "vibeOnDisconnect": true,
+    "weatherRefreshMinutes": 30,
+    "calendarRefreshMinutes": 15
+  }
+}

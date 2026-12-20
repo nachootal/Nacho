@@ -1,0 +1,37 @@
+{
+    "author": "Nacho Otal",
+    "dependencies": {},
+    "keywords": [
+        "pebble-app"
+    ],
+    "name": "nacho",
+    "pebble": {
+        "displayName": "Nacho",
+        "enableMultiJS": false,
+        "manifestVersion": 2,
+        "messageKeys": [],
+        "projectType": "native",
+        "resources": {
+            "media": [
+                {
+                    "file": "fonts/Lato-Bold.ttf",
+                    "name": "Lato_bold_subset_24",
+                    "targetPlatforms": [
+                        "gabbro"
+                    ],
+                    "type": "font"
+                }
+            ]
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "gabbro"
+        ],
+        "usesPermissions": [],
+        "uuid": "68c49c34-a049-4955-830f-d0f44d3aad5d",
+        "watchapp": {
+            "watchface": true
+        }
+    },
+    "version": "1.0.9"
+}
